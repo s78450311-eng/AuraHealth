@@ -347,7 +347,7 @@ export default function DashboardPage() {
     if (heartRate > 100) healthContext += ' Elevated heart rate detected. ';
     if (heartRate < 60 && heartRate > 0) healthContext += ' Low heart rate detected. ';
     if (steps < 5000) healthContext += ' Low activity level. ';
-    if (periodDays.length > 5) healthContext += ' During period. ';
+    if (getTotalPeriodDays() > 5) healthContext += ' During period. ';
     
     setAppointments([
       ...appointments,
